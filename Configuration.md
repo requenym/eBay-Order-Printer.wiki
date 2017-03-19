@@ -28,9 +28,15 @@ $printerDevice - UNC path to the Zebra printer (printer needs to be shared)
 
 ### eBay specific settings
 $siteID - which eBay site to utilize
+
 $devID - from your eBay developer account
+
 $appID - from your eBay developer account
+
 $certID - from your eBay developer account
+
 $serverUrl - URL of the eBay site to utilize
+
 $userToken - from your eBay developer account
+
 $compatabilityLevel - which version of the sdk/api to utilize
